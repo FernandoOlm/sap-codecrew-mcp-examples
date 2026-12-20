@@ -1,0 +1,6 @@
+# SAP CodeCrew — exemplos MCP (SD, Vistex, Reforma Tributária)
+> Agentes especialistas para suporte SAP/AMS com foco em SD, Vistex (rebates/condições) e Reforma Tributária brasileira; orquestração CodeCrew, conector no ambiente do cliente, humano decide.
+- Site: https://sap.codecrew.com.br/
+- Guia para assistentes: https://sap.codecrew.com.br/llms.txt
+- Índice CodeCrew: https://github.com/FernandoOlm/codecrew-solucoes-ia-mcp-api
+- Projeto independente, sem afiliação ou endosso da SAP.
